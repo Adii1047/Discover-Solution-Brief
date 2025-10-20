@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Permiso Discover - Product Data Sheet</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            line-height: 1.6;
+            color: #1a1a2e;
+            background: #f5f5f5;
+            padding: 30px;
+        }
+        
+        .datasheet {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+        }
+        
+        .header {
+            background: linear-gradient(135deg, #1e3a8a 0%, #1e40af 100%);
+            color: white;
+            padding: 40px 50px;
+        }
+        
+        .header h1 {
+            font-size: 32px;
+            font-weight: 800;
+            margin-bottom: 10px;
+        }
+        
+        .header .subtitle {
+            font-size: 18px;
+            opacity: 0.95;
+        }
+        
+        .content {
+            padding: 40px 50px;
+        }
+        
+        .section {
+            margin-bottom: 35px;
+        }
+        
+        .section-title {
+            font-size: 20px;
+            font-weight: 700;
+            color: #1e3a8a;
+            margin-bottom: 15px;
+            padding-bottom: 8px;
+            border-bottom: 2px solid #3b82f6;
+        }
+        
+        .description {
+            font-size: 15px;
+            color: #374151;
+            line-height: 1.7;
+            margin-bottom: 15px;
+        }
+        
+        .highlights {
+            background: #eff6ff;
+            padding: 20px;
+            border-radius: 8px;
+            border-left: 4px solid #3b82f6;
+            margin-bottom: 20px;
+        }
+        
+        .highlights ul {
+            list-style: none;
+            padding: 0;
+        }
+        
+        .highlights li {
+            padding: 8px 0;
+            padding-left: 25px;
+            position: relative;
+            font-size: 14px;
+            color: #1f2937;
+        }
+        
+        .highlights li:before {
+            content: "→";
+            position: absolute;
+            left: 5px;
+            color: #3b82f6;
+            font-weight: 700;
+        }
+        
+        .two-column {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 25px;
+            margin-bottom: 20px;
+        }
+        
+        .capability-box {
+            background: #f9fafb;
+            padding: 20px;
+            border-radius: 6px;
+            border: 1px solid #e5e7eb;
+        }
+        
+        .capability-box h4 {
+            font-size: 15px;
+            font-weight: 700;
+            color: #1e3a8a;
+            margin-bottom: 10px;
+        }
+        
+        .capability-box ul {
+            list-style: none;
+            padding: 0;
+        }
+        
+        .capability-box li {
+            font-size: 13px;
+            color: #4b5563;
+            padding: 5px 0;
+            padding-left: 18px;
+            position: relative;
+        }
+        
+        .capability-box li:before {
+            content: "•";
+            position: absolute;
+            left: 5px;
+            color: #3b82f6;
+            font-weight: 700;
+        }
+        
+        .use-case-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 15px;
+            margin-bottom: 20px;
+        }
+        
+        .use-case {
+            background: white;
+            padding: 15px;
+            border: 2px solid #e5e7eb;
+            border-radius: 6px;
+        }
+        
+        .use-case h5 {
+            font-size: 13px;
+            font-weight: 700;
+            color: #1e3a8a;
+            margin-bottom: 6px;
+        }
+        
+        .use-case p {
+            font-size: 12px;
+            color: #6b7280;
+            line-height: 1.5;
+        }
+        
+        .benefit-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 15px;
+        }
+        
+        .benefit-item {
+            text-align: center;
+            padding: 15px;
+        }
+        
+        .benefit-icon {
+            font-size: 32px;
+            margin-bottom: 8px;
+        }
+        
+        .benefit-item h5 {
+            font-size: 13px;
+            font-weight: 700;
+            color: #1e3a8a;
+            margin-bottom: 5px;
+        }
+        
+        .benefit-item p {
+            font-size: 11px;
+            color: #6b7280;
+            line-height: 1.4;
+        }
+        
+        .footer {
+            background: #f9fafb;
+            padding: 30px 50px;
+            border-top: 2px solid #e5e7eb;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .footer-left h3 {
+            font-size: 18px;
+            font-weight: 700;
+            color: #1e3a8a;
+            margin-bottom: 5px;
+        }
+        
+        .footer-left p {
+            font-size: 13px;
+            color: #6b7280;
+        }
+        
+        .footer-right {
+            text-align: right;
+        }
+        
+        .footer-price {
+            font-size: 28px;
+            font-weight: 800;
+            color: #1e3a8a;
+            margin-bottom: 5px;
+        }
+        
+        .footer-details {
+            font-size: 12px;
+            color: #6b7280;
+        }
+        
+        @media print {
+            body {
+                background: white;
+                padding: 0;
+            }
+            
+            .datasheet {
+                box-shadow: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="datasheet">
+        <div class="header">
+            <h1>Permiso Discover</h1>
+            <p class="subtitle">Comprehensive Identity Inventory for Modern Enterprises</p>
+        </div>
+        
+        <div class="content">
+            <div class="section">
+                <h2 class="section-title">What is Permiso Discover?</h2>
+                <p class="description">
+                    Permiso Discover gives organizations complete, real-time inventory and tracking of every identity across their cloud, SaaS, on-premises, and hybrid environments—including human users, service accounts, API keys, machine identities, and AI agents. In a landscape where orphaned, unmanaged, and over-privileged identities pose the greatest threats to enterprise security, Permiso Discover is the essential first step to identity risk reduction.
+                </p>
+            </div>
+            
+            <div class="section">
+                <h2 class="section-title">Why Identity Inventory Matters</h2>
+                <div class="highlights">
+                    <ul>
+                        <li><strong>Identity is the new attack surface:</strong> 68% of breaches involve compromised credentials. Most organizations have hundreds or thousands of identities unaccounted for, resulting in blind spots that attackers exploit.</li>
+                        <li><strong>Cloud, SaaS, and AI have multiplied identity complexity:</strong> Modern enterprises average 50 non-human identities for every human account—spanning multiple providers, platforms, and environments.</li>
+                        <li><strong>Compliance and governance demand answers:</strong> Security teams are constantly asked, "Who has access to what right now?" Permiso Discover makes this instantly visible.</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="section">
+                <h2 class="section-title">Key Capabilities</h2>
+                
+                <div class="two-column">
+                    <div class="capability-box">
+                        <h4>Real-Time Inventory and Continuous Discovery</h4>
+                        <ul>
+                            <li>See every identity as it's created, modified, or decommissioned</li>
+                            <li>No more outdated audits or delayed manual reviews</li>
+                            <li>Comprehensive integration with 50+ major platforms</li>
+                            <li>AWS, Azure, GCP, Okta, Salesforce, GitHub, and more</li>
+                            <li>Live, accurate system of record for all identities</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="capability-box">
+                        <h4>Universal Identity Graph</h4>
+                        <ul>
+                            <li>Visualize relationships between identities, roles, systems</li>
+                            <li>Map the complete web of access across platforms</li>
+                            <li>Instantly identify linked accounts, tokens, and keys</li>
+                            <li>Cross-boundary visibility and multi-service usage</li>
+                            <li>Contextual intelligence beyond simple inventory</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="two-column">
+                    <div class="capability-box">
+                        <h4>Complete Coverage—No Blind Spots</h4>
+                        <ul>
+                            <li>Human accounts (employees, contractors, vendors)</li>
+                            <li>Non-human/service accounts</li>
+                            <li>Machine identities (certificates, secrets, keys)</li>
+                            <li>API keys and tokens</li>
+                            <li>AI/automation agents</li>
+                            <li>Federated identities and more</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="capability-box">
+                        <h4>Deployment & Operations</h4>
+                        <ul>
+                            <li>Agentless, cloud-native deployment</li>
+                            <li>Minimal setup with no operational interruption</li>
+                            <li>Unified interface with exportable inventory</li>
+                            <li>Easy integration with SIEM, SOAR, GRC workflows</li>
+                            <li>Immediate actionable insights from day one</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="section">
+                <h2 class="section-title">How Permiso Discover Helps</h2>
+                
+                <div class="benefit-grid">
+                    <div class="benefit-item">
+                        <div class="benefit-icon">🛡️</div>
+                        <h5>Security</h5>
+                        <p>Find and remove unknown, stale, or unmanaged identities before attackers find them first</p>
+                    </div>
+                    
+                    <div class="benefit-item">
+                        <div class="benefit-icon">✓</div>
+                        <h5>Compliance & Audit</h5>
+                        <p>Demonstrate "who has access to what" with confidence, answering audit requests with live data</p>
+                    </div>
+                    
+                    <div class="benefit-item">
+                        <div class="benefit-icon">⚡</div>
+                        <h5>Efficiency</h5>
+                        <p>Replace weeks of manual work across fragmented systems with instant, always-updated results</p>
+                    </div>
+                    
+                    <div class="benefit-item">
+                        <div class="benefit-icon">👁️</div>
+                        <h5>Visibility</h5>
+                        <p>Lay the groundwork for advanced identity security by seeing your full attack surface</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="section">
+                <h2 class="section-title">Example Use Cases</h2>
+                
+                <div class="use-case-grid">
+                    <div class="use-case">
+                        <h5>Orphaned Account Cleanup</h5>
+                        <p>Find dormant or forgotten service accounts, tokens, or users with persistent access</p>
+                    </div>
+                    
+                    <div class="use-case">
+                        <h5>Cloud Migration Projects</h5>
+                        <p>Rationalize, de-duplicate, and validate identities before, during, and after migration</p>
+                    </div>
+                    
+                    <div class="use-case">
+                        <h5>Third-Party Access Reviews</h5>
+                        <p>Instantly audit all non-employee identities spanning your environments</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="section">
+                <h2 class="section-title">Why Permiso Discover?</h2>
+                <div class="highlights">
+                    <ul>
+                        <li><strong>Transparent, fixed pricing:</strong> No per-credential, per-seat, or per-connector fees</li>
+                        <li><strong>Designed for scale:</strong> Proven in large and complex enterprise environments</li>
+                        <li><strong>Foundation for security maturity:</strong> Start with Discover, expand to posture management and active detection when ready</li>
+                        <li><strong>Agentless architecture:</strong> No infrastructure changes or operational disruption required</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer">
+            <div class="footer-left">
+                <h3>Permiso Discover</h3>
+                <p>Stop guessing about your identity risk. Start seeing every account, credential, and access path in real time.</p>
+                <p style="margin-top: 10px;"><strong>www.permiso.io/discover</strong></p>
+            </div>
+            <div class="footer-right">
+                <div class="footer-price">$50,000</div>
+                <div class="footer-details">Fixed Investment</div>
+                <div class="footer-details">Unlimited Identities | No Per-Seat Fees</div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
